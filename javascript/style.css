@@ -48,8 +48,23 @@
   Text Spacing
   Text Shadow
 12.Font
+  Font-style
+  Font-Varient
+  Font-Weight
+  Font-Size
+  Line-Height
+  Font-Family
 13.Link
+'LoVeHAte'
+  :link
+  :visited
+  :hover
+  :active
 14.List
+list-style-type
+list-style-position
+list-style-image
+
 15.Table
 16.CSS Layot And Styling Concepts
   Normal Flow/ Default Layout Behaviour/ Document Flow
@@ -104,9 +119,99 @@
   text-decoration-thickness: 10px;
   text-decoration: line-through black wavy 10px;
   text-transform: none;
+  text-indent: ;
+  letter-spacing: ;
+  word-spacing: ;
+  line-height: ; 
+  white-space: ;
+  text-shadow: ; 'offset-x offset-y blur-radius color'
+  font-style: ;
+  font-variant: ;
+  font-weight: ;
+  font-size:;
+  line-height: ;
+  font-family: ;
+  list-style-type: ;
+  list-style-position: ;
+  list-style-image: url();
+  list-style: ;
+    table,
+    tr,
+    th,
+    td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    table:hover {
+      background-color: bisque;
+    }
+}
 
 } */
+/* 
+ Css Layout & Styling Concept:
+ Normal Flow 'Default Layout Behaviour / Documnet Flow'
+  Block-Level Elements
+  Inline Elements
+ Box Model
+  Margins, borders,Padding and the content itself
+ Display Properties
+   display: ;  block inline inline-block flex grid none
 
-P {
-  text-indent: ;
+ Position Properties
+  static 'by default'
+  relative
+  absolute
+  fixed 
+  sticky
+  top bottom left right
+ Overflow Properties
+  visible 'by default'
+  hidden
+  scroll
+  auto
+  overflow-x overflow-y
+ FLoat Properties
+  left
+  right
+  none 'by default'
+  inherit
+ Media Queries
+  
+ Box-Sizing
+
+ Flexbox
+ Grid Layout
+ Transform
+ Transitions
+ Animation
+
+  */
+
+div {
+  width: 50px;
+  height: 50px;
+  border: 1px solid red;
+  background-color: yellow;
+  margin-top: 100px;
+  margin-left: 100px;
+  transition: all 1s ease-in-out 0s;
+  /* transition-property:;
+  transition-duration:;
+  transition-timing-function:;
+  transition-delay:; */
+}
+div:hover {
+  /* rotate: 60deg; */
+  /* transform: rotateX(60deg); */
+  /* transform: rotatey(60deg); */
+  /* transform: rotate(60deg); */
+  /* transform: rotateZ(60deg); */
+  /* transform: scale(2); */
+  /* transform: scaleX(2); */
+  /* transform: scaleY(2); */
+  /* transform: scaleZ(2); */
+  transform: rotate(60deg) scale(2);
 }

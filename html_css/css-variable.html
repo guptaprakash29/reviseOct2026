@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Variable</title>
+    <style>
+      :root {
+        --text-color: pink;
+        --background-color: yellow;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: var(--text-color, green);
+        color: var(--background-color, red);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">css variables</div>
+  </body>
+</html>

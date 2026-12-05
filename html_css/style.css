@@ -1,0 +1,191 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  color: yellowgreen;
+  background-color: yellow;
+  font-size: 50px;
+  
+} */
+
+/* 
+1.Introduction to CSS
+2.Insert CSS
+3.Basic Selectors
+  a.Element Selector
+  b.ID Selector
+  c.Class Selector
+  d.Universal Selector
+  e.Grouping Selector
+4.Combinator Selector
+  a.Descendent Selector 'A B'
+  b.Child Selector 'A>B'
+  c.Adjacent Sibling Selector 'A+B'
+  d.General Sibling Selector 'A~B'
+5.Comments in CSS
+6.CSS Units
+  -Absolute Units
+    Pixels 'px'
+  -Relative Units
+    Percentage
+    em
+    rem
+    vw 'ViewPort Width'
+    vh 'ViewPort Height'
+7.VS Code: Non-Breaking Spaces
+8.Color
+  predefined Color Name
+  rgb
+  HEX
+  HSL
+  rgba &hsla
+9.Background
+10.Border and Outline
+11.Text
+  Text Color
+  Text Allignment
+  Text Decoration
+  Text Transformation
+  Text Spacing
+  Text Shadow
+12.Font
+  Font-style
+  Font-Varient
+  Font-Weight
+  Font-Size
+  Line-Height
+  Font-Family
+13.Link
+'LoVeHAte'
+  :link
+  :visited
+  :hover
+  :active
+14.List
+list-style-type
+list-style-position
+list-style-image
+
+15.Table
+16.CSS Layot And Styling Concepts
+  Normal Flow/ Default Layout Behaviour/ Document Flow
+  Box Model
+  Display Properties
+  Position Properties
+  OverFlow Properties
+  Float Properties
+  Media Queries
+  Box-Sizing
+  Flexbox
+  Grid Layout
+  Transform
+  Transition
+  Animation
+*/
+
+/* p {
+  color: ;
+  background-color: ;
+  background-image:url() ;
+  background-repeat: ; 'repeat(by default) no-repeat repeat-x repeat-y'
+  background-attachment: ; 
+  background-position: ;
+  background-size: ;
+  background: ;
+  border-width: ;
+  border-style: ; none  hidden dashed dotted solid ridge inset outset groove double
+  border-color: ;
+  border-radius: ;
+  border: ;
+  outline: ;
+
+} */
+
+/* p {
+  color: red;
+  width: 100vh;
+  height: 100vh;
+  background: pink url(../images/image.png) no-repeat fixed center/cover;
+  border-width: 1px;
+  border-style: solid;
+  border-color: red;
+  border-radius: 10px;
+  border: 5px solid red;
+  outline: 10px solid yellow;
+  color: red;
+  text-align: justify;
+  text-decoration-line: line-through;
+  text-decoration-color: black;
+  text-decoration-style: wavy;
+  text-decoration-thickness: 10px;
+  text-decoration: line-through black wavy 10px;
+  text-transform: none;
+  text-indent: ;
+  letter-spacing: ;
+  word-spacing: ;
+  line-height: ; 
+  white-space: ;
+  text-shadow: ; 'offset-x offset-y blur-radius color'
+  font-style: ;
+  font-variant: ;
+  font-weight: ;
+  font-size:;
+  line-height: ;
+  font-family: ;
+  list-style-type: ;
+  list-style-position: ;
+  list-style-image: url();
+  list-style: ;
+    table,
+    tr,
+    th,
+    td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    table:hover {
+      background-color: bisque;
+    }
+}
+
+} */
+/* 
+ Css Layout & Styling Concept:
+ Normal Flow 'Default Layout Behaviour / Documnet Flow'
+  Block-Level Elements
+  Inline Elements
+ Box Model
+  Margins, borders,Padding and the content itself
+ Display Properties
+   display: ;  block inline inline-block flex grid none
+
+ Position Properties
+  static 'by default'
+  relative
+  absolute
+  fixed 
+  sticky
+  top bottom left right
+ Overflow Properties
+  visible 'by default'
+  hidden
+  scroll
+  auto
+  overflow-x overflow-y
+ FLoat Properties
+  left
+  right
+  none 'by default'
+  inherit
+ Media Queries
+  
+ Box-Sizing
+
+ Flexbox
+ Grid Layout
+ Transform
+ Transitions
+ animation-keyframe
+
+  */

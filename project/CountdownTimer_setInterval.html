@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Countdown Timer</title>
+  </head>
+  <body>
+    <div>
+      <h2>Countdown Timer</h2>
+      <p id="timer">10</p>
+      <button id="cancelBtn">Cancel Timer</button>
+    </div>
+    <script>
+      let count = 10;
+
+      let timerId = setInterval(() => {
+        if (count > 0) {
+          document.getElementById("timer").textContent = count;
+          count--;
+        } else {
+          document.getElementById("timer").textContent = "Time's up!";
+          clearInterval(timerId);
+        }
+      }, 1000);
+      document.getElementById("cancelBtn").addEventListener("click", () => {
+        clearInterval(timerId);
+        document.getElementById("timer").textContent = "Timer Cancelled!";
+      });
+    </script>
+  </body>
+</html>
